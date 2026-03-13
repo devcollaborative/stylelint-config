@@ -1,0 +1,31 @@
+{
+  "name": "@devcollaborative/stylelint-config",
+  "version": "0.1.0",
+  "description": "DevCollaborative's stylelint configuration for WordPress and Drupal projects.",
+  "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devcollaborative/stylelint-config.git"
+  },
+  "keywords": [
+    "stylelint",
+    "stylelint-config",
+    "scss",
+    "css"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "stylelint": ">=16"
+  },
+  "dependencies": {
+    "@stylistic/stylelint-plugin": ">=3",
+    "stylelint-config-idiomatic-order": ">=10",
+    "stylelint-config-standard-scss": ">=13",
+    "stylelint-declaration-block-no-ignored-properties": ">=2",
+    "stylelint-order": ">=6",
+    "stylelint-scss": ">=6"
+  }
+}
