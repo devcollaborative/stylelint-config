@@ -46,6 +46,12 @@ module.exports = {
 
     'shorthand-property-no-redundant-values': true,
 
+    // Longhand properties can make code less readable.
+    'declaration-block-no-redundant-longhand-properties': null,
+
+    // Allow double hyphens in custom property names to support WordPress variables, e.g. --wp--preset--color--primary
+    'custom-property-pattern': '^[a-z][a-z0-9]*(-{1,2}[a-z0-9]+)*$',
+
     // ---------------------------------------------------------------------------
     // SCSS
     // ---------------------------------------------------------------------------
